@@ -1,6 +1,6 @@
 % Общая преамбула всех документов каталога.
-% \instrument{имя} — выделить название инструмента курса.
+% \instr{имя}{назначение} — название и краткое назначение инструмента.
 \usepackage{fontspec}
 \setmainfont{DejaVu Serif}
 \usepackage[russian]{babel}
-\newcommand{\instrument}[1]{\textbf{#1}}
+\newcommand{\instr}[2]{\textbf{#1} --- #2}
